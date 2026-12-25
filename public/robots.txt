@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bilibilisfactory.tech/sitemap.xml
+Sitemap: https://emanuelbinimelis.com.ar/sitemap.xml

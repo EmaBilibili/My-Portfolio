@@ -7,7 +7,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="repla
 
 from playwright.sync_api import sync_playwright
 
-URL = "https://www.bilibilisfactory.tech/"
+URL = "https://emanuelbinimelis.com.ar/"
 DESKTOP_OUTPUT = "/tmp/seo-audit-desktop.png"
 MOBILE_OUTPUT = "/tmp/seo-audit-mobile.png"
 
